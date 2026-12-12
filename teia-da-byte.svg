@@ -1,0 +1,321 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 324" width="880" height="324">
+  <defs>
+    
+    <radialGradient id="tbabd" cx="0.36" cy="0.3" r="0.8">
+      <stop offset="0" stop-color="#4146b8"/><stop offset="0.5" stop-color="#22217a"/><stop offset="1" stop-color="#0d0c38"/>
+    </radialGradient>
+    <radialGradient id="tbhead" cx="0.4" cy="0.25" r="0.85">
+      <stop offset="0" stop-color="#3a3ca6"/><stop offset="0.65" stop-color="#1f1e6b"/><stop offset="1" stop-color="#0f0e3d"/>
+    </radialGradient>
+    <linearGradient id="tbleg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2e2d86"/><stop offset="1" stop-color="#14134a"/>
+    </linearGradient>
+    <linearGradient id="tbmoon" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#eef0ff"/><stop offset="0.45" stop-color="#a9b0ec"/><stop offset="0.75" stop-color="#c9b9ff"/><stop offset="1" stop-color="#7a82d0"/>
+    </linearGradient>
+    <linearGradient id="tbsilk" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#c9d6ff"/><stop offset="0.5" stop-color="#9fb4f0"/><stop offset="1" stop-color="#6f86d8"/>
+    </linearGradient>
+    <linearGradient id="tbcrysL" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e2f6ff"/><stop offset="1" stop-color="#7cc8ff"/>
+    </linearGradient>
+    <linearGradient id="tbcrysR" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7cc8ff"/><stop offset="1" stop-color="#2f6fe0"/>
+    </linearGradient>
+    <radialGradient id="tbeye" cx="0.42" cy="0.38" r="0.7">
+      <stop offset="0" stop-color="#ffd877"/><stop offset="0.55" stop-color="#f5a623"/><stop offset="1" stop-color="#b8640a"/>
+    </radialGradient>
+    <radialGradient id="tbruneglow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#5fb8ff" stop-opacity=".55"/><stop offset="1" stop-color="#5fb8ff" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="tbglow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="1.8" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+
+    <filter id="tglow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="3.2"/></filter>
+    <radialGradient id="halo" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#3a86ff" stop-opacity=".18"/><stop offset="1" stop-color="#3a86ff" stop-opacity="0"/></radialGradient>
+    <radialGradient id="drop1" cx=".38" cy=".35" r=".7"><stop offset="0" stop-color="#ffffff"/><stop offset=".35" stop-color="#2f5fb3"/><stop offset="1" stop-color="#2f5fb3"/></radialGradient><radialGradient id="drop2" cx=".38" cy=".35" r=".7"><stop offset="0" stop-color="#ffffff"/><stop offset=".35" stop-color="#3a86ff"/><stop offset="1" stop-color="#2f5fb3"/></radialGradient><radialGradient id="drop3" cx=".38" cy=".35" r=".7"><stop offset="0" stop-color="#ffffff"/><stop offset=".35" stop-color="#7fb8ff"/><stop offset="1" stop-color="#3a86ff"/></radialGradient><radialGradient id="drop4" cx=".38" cy=".35" r=".7"><stop offset="0" stop-color="#ffffff"/><stop offset=".35" stop-color="#00d4ff"/><stop offset="1" stop-color="#7fb8ff"/></radialGradient>
+    <clipPath id="card"><rect width="880" height="324" rx="6"/></clipPath>
+    <style>
+      .t { font-family:'Segoe UI', Ubuntu, sans-serif }
+      .h { font-family:'Segoe UI', Ubuntu, sans-serif; font-weight:600; font-size:22px; fill:#00D4FF }
+      .big { font-family:'Segoe UI', Ubuntu, sans-serif; font-weight:700; font-size:22px; fill:#EEF5FF }
+      .s { font-family:'Segoe UI', Ubuntu, sans-serif; font-size:13px; fill:#7f9cc9 }
+      .m { font-family:'Segoe UI', Ubuntu, sans-serif; font-size:10px; fill:#5f7ba6 }
+
+      .byte-breath { animation: bytebreath 2.6s ease-in-out infinite }
+      @keyframes bytebreath { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-3px)} }
+      .byte-eyes { transform-box:fill-box; transform-origin:50% 50%; animation: byteblink 4.5s infinite }
+      @keyframes byteblink { 0%,93%,100%{transform:scaleY(1)} 96%{transform:scaleY(.1)} }
+      .byte-rune { animation: byterune 2.4s ease-in-out infinite }
+      @keyframes byterune { 0%,100%{opacity:.7} 50%{opacity:1} }
+      .byte-mini { animation: bytemini 1.8s ease-in-out infinite }
+      .byte-mini.m2{animation-delay:.3s} .byte-mini.m3{animation-delay:.6s}
+      @keyframes bytemini { 0%,100%{opacity:.65} 50%{opacity:1} }
+      .byte-blade { animation: byteglint 2s ease-in-out infinite }
+      @keyframes byteglint { 0%,100%{filter:brightness(1)} 50%{filter:brightness(1.35)} }
+
+    </style>
+  </defs>
+  <g clip-path="url(#card)">
+  <rect width="880" height="324" fill="#060A14"/>
+  <circle cx="250" cy="162" r="154" fill="url(#halo)"/>
+
+  <!-- teia (balança devagar com o vento) -->
+  <g>
+    <animateTransform attributeName="transform" type="rotate" dur="9s" repeatCount="indefinite" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1" keyTimes="0;.5;1"
+      values="-1.4 250 162;1.4 250 162;-1.4 250 162"/>
+    <g fill="none" stroke-linecap="round">
+      <path d="M151.2 71.5 L0 0 M352.5 75.7 L480 0 M348.0 253.3 L460 324 M160.7 261.9 L0 324 M116.0 162.2 L0 152" stroke="#7fb8ff" stroke-opacity=".22" stroke-width="1"/>
+      <path d="M267.9 164.1 L383.1 177.3 M266.7 168.6 L374.6 211.3 M264.5 172.6 L358.2 241.0 M261.4 175.9 L334.9 265.7 M257.4 178.4 L305.1 284.2 M252.9 179.8 L271.5 294.3 M248.3 179.9 L237.5 295.4 M243.9 178.9 L204.4 288.0 M239.7 176.8 L173.3 271.9 M236.2 173.6 L147.4 248.2 M233.7 169.6 L128.5 218.6 M232.3 165.1 L118.0 185.1 M232.1 160.6 L116.4 151.2 M233.0 156.1 L123.4 118.0 M235.1 151.9 L139.2 86.7 M238.2 148.4 L162.5 60.5 M242.1 145.8 L190.8 41.8 M246.4 144.4 L223.0 30.8 M248.2 144.1 L236.4 28.7 M250.0 144.0 L250.0 28.0 M253.8 144.4 L278.2 31.0 M257.4 145.6 L305.1 39.8 M261.4 148.1 L334.9 58.3 M264.6 151.5 L358.9 83.9 M266.7 155.2 L374.2 111.6 M267.8 159.3 L382.5 142.2 M295.7 167.2 Q290.2 172.1 292.8 178.9 M292.8 178.9 Q286.3 182.0 287.1 189.1 M287.1 189.1 Q280.1 190.5 279.1 197.6 M279.1 197.6 Q271.8 197.2 268.9 203.9 M268.9 203.9 Q261.9 201.6 257.4 207.4 M257.4 207.4 Q251.4 203.4 245.7 207.8 M245.7 207.8 Q241.0 202.4 234.3 205.3 M234.3 205.3 Q230.9 198.8 223.7 199.7 M223.7 199.7 Q222.1 192.5 214.8 191.6 M214.8 191.6 Q215.1 184.2 208.3 181.4 M208.3 181.4 Q210.5 174.4 204.7 169.9 M204.7 169.9 Q208.6 163.9 204.1 158.3 M204.1 158.3 Q209.5 153.5 206.5 146.9 M206.5 146.9 Q213.0 143.4 212.0 136.1 M212.0 136.1 Q219.1 134.4 220.0 127.2 M220.0 127.2 Q227.2 127.5 229.7 120.7 M229.7 120.7 Q236.6 122.8 240.7 116.9 M240.7 116.9 Q243.7 121.1 245.3 116.2 M245.3 116.2 Q247.9 120.7 250.0 116.0 M250.0 116.0 Q254.4 120.8 259.7 117.0 M259.7 117.0 Q262.9 122.7 268.9 120.1 M268.9 120.1 Q271.8 126.8 279.1 126.4 M279.1 126.4 Q280.2 133.7 287.4 135.2 M287.4 135.2 Q286.3 142.0 292.6 144.7 M292.6 144.7 Q289.9 151.1 295.5 155.2 M295.5 155.2 Q291.4 161.3 295.7 167.2 M308.6 168.7 Q301.5 174.9 304.9 183.7 M304.9 183.7 Q296.5 187.6 297.6 196.8 M297.6 196.8 Q288.6 198.5 287.4 207.7 M287.4 207.7 Q278.0 207.1 274.2 215.8 M274.2 215.8 Q265.3 212.9 259.5 220.2 M259.5 220.2 Q251.8 215.1 244.5 220.7 M244.5 220.7 Q238.4 213.8 229.9 217.5 M229.9 217.5 Q225.6 209.1 216.2 210.4 M216.2 210.4 Q214.2 201.2 204.8 199.9 M204.8 199.9 Q205.2 190.5 196.5 186.9 M196.5 186.9 Q199.3 177.9 191.9 172.2 M191.9 172.2 Q197.0 164.5 191.2 157.3 M191.2 157.3 Q198.0 151.1 194.3 142.6 M194.3 142.6 Q202.6 138.2 201.2 128.8 M201.2 128.8 Q210.4 126.7 211.5 117.3 M211.5 117.3 Q220.7 117.7 224.0 109.1 M224.0 109.1 Q232.8 111.8 238.1 104.2 M238.1 104.2 Q241.9 109.5 244.0 103.3 M244.0 103.3 Q247.3 109.0 250.0 103.0 M250.0 103.0 Q255.6 109.2 262.4 104.3 M262.4 104.3 Q266.6 111.6 274.2 108.2 M274.2 108.2 Q278.0 116.9 287.4 116.3 M287.4 116.3 Q288.7 125.7 297.9 127.6 M297.9 127.6 Q296.5 136.4 304.7 139.8 M304.7 139.8 Q301.2 148.0 308.4 153.3 M308.4 153.3 Q303.1 161.1 308.6 168.7 M321.5 170.2 Q312.9 177.8 316.9 188.5 M316.9 188.5 Q306.7 193.3 308.1 204.5 M308.1 204.5 Q297.1 206.5 295.6 217.7 M295.6 217.7 Q284.1 217.1 279.6 227.6 M279.6 227.6 Q268.7 224.1 261.5 233.1 M261.5 233.1 Q252.2 226.8 243.3 233.7 M243.3 233.7 Q235.8 225.2 225.5 229.7 M225.5 229.7 Q220.2 219.5 208.8 221.0 M208.8 221.0 Q206.3 209.8 194.9 208.3 M194.9 208.3 Q195.4 196.8 184.7 192.4 M184.7 192.4 Q188.2 181.4 179.1 174.4 M179.1 174.4 Q185.3 165.0 178.2 156.2 M178.2 156.2 Q186.6 148.7 182.0 138.4 M182.0 138.4 Q192.1 132.9 190.5 121.5 M190.5 121.5 Q201.6 118.9 203.0 107.5 M203.0 107.5 Q214.3 107.9 218.2 97.4 M218.2 97.4 Q229.0 100.7 235.5 91.5 M235.5 91.5 Q240.2 98.0 242.7 90.4 M242.7 90.4 Q246.7 97.3 250.0 90.0 M250.0 90.0 Q256.8 97.6 265.1 91.6 M265.1 91.6 Q270.2 100.4 279.6 96.4 M279.6 96.4 Q284.1 106.9 295.6 106.3 M295.6 106.3 Q297.3 117.7 308.5 120.0 M308.5 120.0 Q306.7 130.7 316.7 134.9 M316.7 134.9 Q312.5 144.9 321.2 151.4 M321.2 151.4 Q314.8 160.9 321.5 170.2 M334.4 171.7 Q324.2 180.6 329.0 193.3 M329.0 193.3 Q317.0 198.9 318.6 212.1 M318.6 212.1 Q305.6 214.6 303.8 227.8 M303.8 227.8 Q290.3 227.0 284.9 239.5 M284.9 239.5 Q272.0 235.3 263.6 245.9 M263.6 245.9 Q252.6 238.5 242.1 246.6 M242.1 246.6 Q233.3 236.7 221.1 241.9 M221.1 241.9 Q214.8 229.9 201.3 231.7 M201.3 231.7 Q198.4 218.4 184.9 216.7 M184.9 216.7 Q185.5 203.1 173.0 197.9 M173.0 197.9 Q177.0 185.0 166.3 176.7 M166.3 176.7 Q173.6 165.6 165.3 155.2 M165.3 155.2 Q175.1 146.2 169.7 134.1 M169.7 134.1 Q181.6 127.6 179.7 114.2 M179.7 114.2 Q192.9 111.1 194.5 97.6 M194.5 97.6 Q207.8 98.2 212.5 85.7 M212.5 85.7 Q225.2 89.6 232.8 78.7 M232.8 78.7 Q238.4 86.4 241.4 77.4 M241.4 77.4 Q246.1 85.6 250.0 77.0 M250.0 77.0 Q258.1 85.9 267.9 78.9 M267.9 78.9 Q273.9 89.3 284.9 84.5 M284.9 84.5 Q290.3 97.0 303.8 96.2 M303.8 96.2 Q305.8 109.7 319.1 112.4 M319.1 112.4 Q317.0 125.1 328.8 130.1 M328.8 130.1 Q323.8 141.8 334.1 149.5 M334.1 149.5 Q326.5 160.7 334.4 171.7 M347.4 173.2 Q335.6 183.4 341.1 198.1 M341.1 198.1 Q327.2 204.6 329.1 219.8 M329.1 219.8 Q314.1 222.6 312.1 237.8 M312.1 237.8 Q296.4 237.0 290.3 251.3 M290.3 251.3 Q275.4 246.5 265.7 258.7 M265.7 258.7 Q253.0 250.1 240.9 259.6 M240.9 259.6 Q230.7 248.1 216.7 254.2 M216.7 254.2 Q209.4 240.3 193.9 242.3 M193.9 242.3 Q190.5 227.1 175.0 225.0 M175.0 225.0 Q175.6 209.4 161.2 203.4 M161.2 203.4 Q165.9 188.5 153.5 178.9 M153.5 178.9 Q161.9 166.1 152.3 154.1 M152.3 154.1 Q163.7 143.8 157.4 129.8 M157.4 129.8 Q171.2 122.4 169.0 106.9 M169.0 106.9 Q184.2 103.3 186.0 87.8 M186.0 87.8 Q201.3 88.4 206.7 74.1 M206.7 74.1 Q221.4 78.6 230.2 66.0 M230.2 66.0 Q236.6 74.8 240.1 64.5 M240.1 64.5 Q245.5 73.9 250.0 64.0 M250.0 64.0 Q259.3 74.3 270.6 66.2 M270.6 66.2 Q277.5 78.2 290.3 72.7 M290.3 72.7 Q296.4 87.0 312.1 86.2 M312.1 86.2 Q314.3 101.6 329.6 104.9 M329.6 104.9 Q327.2 119.4 340.8 125.2 M340.8 125.2 Q335.1 138.8 346.9 147.5 M346.9 147.5 Q338.2 160.5 347.4 173.2 M360.3 174.7 Q346.9 186.3 353.2 202.8 M353.2 202.8 Q337.5 210.2 339.6 227.5 M339.6 227.5 Q322.6 230.7 320.3 247.9 M320.3 247.9 Q302.6 246.9 295.6 263.2 M295.6 263.2 Q278.8 257.7 267.8 271.6 M267.8 271.6 Q253.4 261.8 239.7 272.5 M239.7 272.5 Q228.2 259.5 212.2 266.4 M212.2 266.4 Q204.0 250.7 186.4 253.0 M186.4 253.0 Q182.6 235.7 165.0 233.4 M165.0 233.4 Q165.8 215.7 149.4 208.9 M149.4 208.9 Q154.7 192.0 140.7 181.2 M140.7 181.2 Q150.2 166.7 139.4 153.1 M139.4 153.1 Q152.2 141.4 145.2 125.6 M145.2 125.6 Q160.7 117.1 158.2 99.6 M158.2 99.6 Q175.4 95.5 177.5 77.9 M177.5 77.9 Q194.9 78.7 201.0 62.4 M201.0 62.4 Q217.6 67.5 227.6 53.3 M227.6 53.3 Q234.8 63.3 238.7 51.6 M238.7 51.6 Q244.9 62.2 250.0 51.0 M250.0 51.0 Q260.6 62.7 273.3 53.5 M273.3 53.5 Q281.2 67.1 295.6 60.8 M295.6 60.8 Q302.6 77.1 320.3 76.1 M320.3 76.1 Q322.8 93.6 340.2 97.3 M340.2 97.3 Q337.5 113.8 352.9 120.3 M352.9 120.3 Q346.4 135.7 359.8 145.6 M359.8 145.6 Q349.9 160.3 360.3 174.7 M373.2 176.1 Q358.3 189.1 365.3 207.6 M365.3 207.6 Q347.7 215.9 350.1 235.1 M350.1 235.1 Q331.1 238.7 328.5 258.0 M328.5 258.0 Q308.8 256.9 300.9 275.1 M300.9 275.1 Q282.1 268.9 269.9 284.4 M269.9 284.4 Q253.8 273.5 238.5 285.5 M238.5 285.5 Q225.6 270.9 207.8 278.6 M207.8 278.6 Q198.6 261.1 179.0 263.7 M179.0 263.7 Q174.7 244.3 155.0 241.8 M155.0 241.8 Q155.9 222.0 137.6 214.4 M137.6 214.4 Q143.5 195.5 127.9 183.4 M127.9 183.4 Q138.5 167.2 126.4 152.0 M126.4 152.0 Q140.8 139.0 132.9 121.3 M132.9 121.3 Q150.3 111.9 147.4 92.3 M147.4 92.3 Q166.7 87.7 169.1 68.1 M169.1 68.1 Q188.4 68.9 195.3 50.7 M195.3 50.7 Q213.8 56.4 225.0 40.6 M225.0 40.6 Q233.1 51.7 237.4 38.6 M237.4 38.6 Q244.3 50.5 250.0 38.0 M250.0 38.0 Q261.8 51.0 276.1 40.8 M276.1 40.8 Q284.8 56.0 300.9 48.9 M300.9 48.9 Q308.8 67.1 328.5 66.0 M328.5 66.0 Q331.4 85.6 350.7 89.7 M350.7 89.7 Q347.7 108.1 364.9 115.4 M364.9 115.4 Q357.7 132.6 372.6 143.7 M372.6 143.7 Q361.6 160.1 373.2 176.1" stroke="#7fb8ff" stroke-opacity=".2" stroke-width=".9"/>
+      <path d="M269.9 164.3 L268.6 169.4 L266.2 173.8 L262.7 177.5 L258.2 180.2 L253.2 181.7 L248.1 181.9 L243.2 180.8 L238.5 178.4 L234.7 174.9 L231.9 170.4 L230.3 165.5 L230.1 160.4 L231.1 155.4 L233.5 150.8 L236.9 146.8 L241.2 144.1 L246.0 142.4 L248.0 142.1 L250.0 142.0 L254.2 142.4 L258.2 143.8 L262.7 146.5 L266.2 150.3 L268.5 154.5 L269.8 159.0 Z M277.8 165.2 L276.0 172.3 L272.6 178.5 L267.7 183.7 L261.5 187.5 L254.5 189.6 L247.4 189.9 L240.5 188.3 L234.0 185.0 L228.6 180.0 L224.6 173.8 L222.4 166.8 L222.1 159.7 L223.6 152.8 L226.8 146.3 L231.7 140.8 L237.6 136.9 L244.3 134.6 L247.2 134.1 L250.0 134.0 L255.9 134.6 L261.5 136.5 L267.7 140.3 L272.7 145.7 L275.9 151.5 L277.7 157.9 Z M285.8 166.1 L283.5 175.2 L279.1 183.2 L272.8 189.9 L264.8 194.8 L255.8 197.5 L246.7 197.8 L237.8 195.9 L229.4 191.5 L222.4 185.2 L217.4 177.2 L214.5 168.2 L214.1 159.1 L216.0 150.2 L220.2 141.8 L226.5 134.7 L234.1 129.7 L242.7 126.7 L246.3 126.2 L250.0 126.0 L257.6 126.8 L264.8 129.2 L272.8 134.1 L279.2 141.0 L283.4 148.5 L285.6 156.7 Z" stroke="#7fb8ff" stroke-opacity=".3" stroke-width=".9"/>
+    </g>
+    <text x="280.7" y="22.8" class="m" text-anchor="middle">dez</text><text x="342.5" y="52.5" class="m" text-anchor="middle">jan</text><text x="385.3" y="110.6" class="m" text-anchor="middle">fev</text><text x="395.0" y="182.2" class="m" text-anchor="middle">mar</text><text x="367.9" y="251.6" class="m" text-anchor="middle">abr</text><text x="310.0" y="298.6" class="m" text-anchor="middle">mai</text><text x="236.4" y="310.9" class="m" text-anchor="middle">jun</text><text x="166.4" y="285.2" class="m" text-anchor="middle">jul</text><text x="117.7" y="227.2" class="m" text-anchor="middle">ago</text><text x="104.5" y="153.8" class="m" text-anchor="middle">set</text><text x="129.3" y="83.4" class="m" text-anchor="middle">out</text><text x="185.5" y="34.5" class="m" text-anchor="middle">nov</text><text x="235.2" y="20.3" class="m" text-anchor="middle">dez</text>
+
+    <!-- onda de vibração saindo do centro -->
+    <circle cx="250" cy="162" r="22" fill="none" stroke="#7fb8ff" stroke-width="2" opacity="0">
+      <animate attributeName="r" dur="4.0s" repeatCount="indefinite" values="22;138" keyTimes="0;.55" calcMode="spline" keySplines=".2 .6 .4 1"/>
+      <animate attributeName="opacity" dur="4.0s" repeatCount="indefinite" values=".55;0;0" keyTimes="0;.55;1"/>
+      <animate attributeName="stroke-width" dur="4.0s" repeatCount="indefinite" values="3;.5;.5" keyTimes="0;.55;1"/>
+    </circle>
+
+    <!-- gotas de orvalho = contribuições -->
+    
+    <g>
+      <circle cx="309.6" cy="85.2" r="8.3" fill="#2f5fb3" opacity="0" filter="url(#tglow)">
+        <animate attributeName="opacity" dur="4.0s" begin="1.48s" repeatCount="indefinite" values="0;.85;0" keyTimes="0;.12;.5"/>
+      </circle>
+      <circle cx="309.6" cy="85.2" r="3.3" fill="url(#drop1)">
+        <animate attributeName="opacity" dur="3s" begin="2.43s" repeatCount="indefinite" values=".75;1;.75"/>
+      </circle>
+      <circle cx="308.5" cy="84.1" r="1.0" fill="#fff" opacity=".85"/>
+      <title>2026-01-15: 2 contribuições</title>
+    </g>
+    <g>
+      <circle cx="324.4" cy="102.7" r="8.3" fill="#2f5fb3" opacity="0" filter="url(#tglow)">
+        <animate attributeName="opacity" dur="4.0s" begin="1.44s" repeatCount="indefinite" values="0;.85;0" keyTimes="0;.12;.5"/>
+      </circle>
+      <circle cx="324.4" cy="102.7" r="3.3" fill="url(#drop1)">
+        <animate attributeName="opacity" dur="3s" begin="1.61s" repeatCount="indefinite" values=".75;1;.75"/>
+      </circle>
+      <circle cx="323.2" cy="101.5" r="1.0" fill="#fff" opacity=".85"/>
+      <title>2026-01-29: 2 contribuições</title>
+    </g>
+    <g>
+      <circle cx="277.0" cy="209.6" r="9.7" fill="#7fb8ff" opacity="0" filter="url(#tglow)">
+        <animate attributeName="opacity" dur="4.0s" begin="0.64s" repeatCount="indefinite" values="0;.85;0" keyTimes="0;.12;.5"/>
+      </circle>
+      <circle cx="277.0" cy="209.6" r="4.7" fill="url(#drop3)">
+        <animate attributeName="opacity" dur="3s" begin="0.35s" repeatCount="indefinite" values=".75;1;.75"/>
+      </circle>
+      <circle cx="275.4" cy="207.9" r="1.4" fill="#fff" opacity=".85"/>
+      <title>2026-05-11: 6 contribuições</title>
+    </g>
+    <g>
+      <circle cx="148.1" cy="91.5" r="8.3" fill="#2f5fb3" opacity="0" filter="url(#tglow)">
+        <animate attributeName="opacity" dur="4.0s" begin="2.00s" repeatCount="indefinite" values="0;.85;0" keyTimes="0;.12;.5"/>
+      </circle>
+      <circle cx="148.1" cy="91.5" r="3.3" fill="url(#drop1)">
+        <animate attributeName="opacity" dur="3s" begin="2.18s" repeatCount="indefinite" values=".75;1;.75"/>
+      </circle>
+      <circle cx="147.0" cy="90.3" r="1.0" fill="#fff" opacity=".85"/>
+      <title>2026-10-17: 2 contribuições</title>
+    </g>
+    <g>
+      <circle cx="194.1" cy="87.5" r="10.4" fill="#00d4ff" opacity="0" filter="url(#tglow)">
+        <animate attributeName="opacity" dur="4.0s" begin="1.40s" repeatCount="indefinite" values="0;.85;0" keyTimes="0;.12;.5"/>
+      </circle>
+      <circle cx="194.1" cy="87.5" r="5.4" fill="url(#drop4)">
+        <animate attributeName="opacity" dur="3s" begin="0.21s" repeatCount="indefinite" values=".75;1;.75"/>
+      </circle>
+      <circle cx="192.2" cy="85.6" r="1.6" fill="#fff" opacity=".85"/>
+      <title>2026-11-05: 9 contribuições</title>
+    </g>
+    <g>
+      <circle cx="209.1" cy="94.1" r="8.3" fill="#2f5fb3" opacity="0" filter="url(#tglow)">
+        <animate attributeName="opacity" dur="4.0s" begin="1.12s" repeatCount="indefinite" values="0;.85;0" keyTimes="0;.12;.5"/>
+      </circle>
+      <circle cx="209.1" cy="94.1" r="3.3" fill="url(#drop1)">
+        <animate attributeName="opacity" dur="3s" begin="2.43s" repeatCount="indefinite" values=".75;1;.75"/>
+      </circle>
+      <circle cx="208.0" cy="92.9" r="1.0" fill="#fff" opacity=".85"/>
+      <title>2026-11-11: 1 contribuição</title>
+    </g>
+
+    <!-- Byte no centro da teia, dando um puxão a cada onda -->
+    <g transform="translate(250,166)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" dur="4.0s" repeatCount="indefinite"
+          values="0 0;0 3;0 0;0 0" keyTimes="0;.06;.2;1" calcMode="spline" keySplines=".3 0 .7 1;.3 0 .7 1;0 0 1 1"/>
+        <g transform="scale(.3)">
+    <g class="byte-breath">
+      <ellipse cx="0" cy="76" rx="124" ry="9" fill="#000" opacity=".4"/>
+      
+      <g>
+        <path d="M-22.0 -4.0 L-98.0 -30.0 L-119.0 34.4" stroke="#07061f" stroke-width="12" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M-22.0 -4.0 L-98.0 -30.0" stroke="url(#tbleg)" stroke-width="8.5" fill="none" stroke-linecap="round"/>
+        <path d="M-98.0 -30.0 L-119.0 34.4" stroke="url(#tbleg)" stroke-width="6.5" fill="none" stroke-linecap="round"/>
+        <path d="M-21.2 -6.3 L-97.2 -32.3" stroke="#5a60d6" stroke-width="1.8" stroke-linecap="round" opacity=".9"/><polygon points="-70.2 -20.5 -63.3 -23.1 -58.4 -16.4 -64.5 -14.7" fill="url(#tbmoon)" stroke="#4a4f9e" stroke-width="1.4" stroke-linejoin="round"/><path d="M-70.2 -20.5 L-63.8 -18.3 L-58.4 -16.4" stroke="#ffffff" stroke-width=".9" opacity=".7" fill="none"/>
+        <polygon points="-122.2 33.3 -128.0 62.0 -115.8 35.5" fill="#24237a" stroke="#07061f" stroke-width="1.8" stroke-linejoin="round"/>
+        <circle cx="-119.0" cy="34.4" r="3.2" fill="#c98a1c" stroke="#07061f" stroke-width="1.6"/>
+        <circle cx="-98.0" cy="-30.0" r="5" fill="#c98a1c" stroke="#07061f" stroke-width="2"/>
+        <circle cx="-99.4" cy="-31.4" r="1.5" fill="#ffe2a0"/>
+      </g>
+      <g>
+        <path d="M22.0 -4.0 L98.0 -30.0 L119.0 34.4" stroke="#07061f" stroke-width="12" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M22.0 -4.0 L98.0 -30.0" stroke="url(#tbleg)" stroke-width="8.5" fill="none" stroke-linecap="round"/>
+        <path d="M98.0 -30.0 L119.0 34.4" stroke="url(#tbleg)" stroke-width="6.5" fill="none" stroke-linecap="round"/>
+        <path d="M21.2 -6.3 L97.2 -32.3" stroke="#5a60d6" stroke-width="1.8" stroke-linecap="round" opacity=".9"/><polygon points="70.2 -20.5 66.3 -14.2 58.4 -16.4 62.1 -21.6" fill="url(#tbmoon)" stroke="#4a4f9e" stroke-width="1.4" stroke-linejoin="round"/><path d="M70.2 -20.5 L63.8 -18.3 L58.4 -16.4" stroke="#ffffff" stroke-width=".9" opacity=".7" fill="none"/>
+        <polygon points="115.8 35.5 128.0 62.0 122.2 33.3" fill="#24237a" stroke="#07061f" stroke-width="1.8" stroke-linejoin="round"/>
+        <circle cx="119.0" cy="34.4" r="3.2" fill="#c98a1c" stroke="#07061f" stroke-width="1.6"/>
+        <circle cx="98.0" cy="-30.0" r="5" fill="#c98a1c" stroke="#07061f" stroke-width="2"/>
+        <circle cx="96.6" cy="-31.4" r="1.5" fill="#ffe2a0"/>
+      </g>
+      <g>
+        <path d="M-24.0 2.0 L-86.0 -46.0 L-101.4 33.8" stroke="#07061f" stroke-width="12" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M-24.0 2.0 L-86.0 -46.0" stroke="url(#tbleg)" stroke-width="8.5" fill="none" stroke-linecap="round"/>
+        <path d="M-86.0 -46.0 L-101.4 33.8" stroke="url(#tbleg)" stroke-width="6.5" fill="none" stroke-linecap="round"/>
+        <path d="M-22.5 0.1 L-84.5 -47.9" stroke="#5a60d6" stroke-width="1.8" stroke-linecap="round" opacity=".9"/><polygon points="-63.4 -28.5 -56.1 -28.7 -53.6 -20.9 -59.9 -21.2" fill="url(#tbmoon)" stroke="#4a4f9e" stroke-width="1.4" stroke-linejoin="round"/><path d="M-63.4 -28.5 L-58.1 -24.4 L-53.6 -20.9" stroke="#ffffff" stroke-width=".9" opacity=".7" fill="none"/>
+        <polygon points="-104.7 33.2 -108.0 68.0 -98.1 34.4" fill="#24237a" stroke="#07061f" stroke-width="1.8" stroke-linejoin="round"/>
+        <circle cx="-101.4" cy="33.8" r="3.2" fill="#c98a1c" stroke="#07061f" stroke-width="1.6"/>
+        <circle cx="-86.0" cy="-46.0" r="5" fill="#c98a1c" stroke="#07061f" stroke-width="2"/>
+        <circle cx="-87.4" cy="-47.4" r="1.5" fill="#ffe2a0"/>
+      </g>
+      <g>
+        <path d="M24.0 2.0 L86.0 -46.0 L101.4 33.8" stroke="#07061f" stroke-width="12" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M24.0 2.0 L86.0 -46.0" stroke="url(#tbleg)" stroke-width="8.5" fill="none" stroke-linecap="round"/>
+        <path d="M86.0 -46.0 L101.4 33.8" stroke="url(#tbleg)" stroke-width="6.5" fill="none" stroke-linecap="round"/>
+        <path d="M22.5 0.1 L84.5 -47.9" stroke="#5a60d6" stroke-width="1.8" stroke-linecap="round" opacity=".9"/><polygon points="63.4 -28.5 61.8 -21.3 53.6 -20.9 55.5 -27.0" fill="url(#tbmoon)" stroke="#4a4f9e" stroke-width="1.4" stroke-linejoin="round"/><path d="M63.4 -28.5 L58.1 -24.4 L53.6 -20.9" stroke="#ffffff" stroke-width=".9" opacity=".7" fill="none"/>
+        <polygon points="98.1 34.4 108.0 68.0 104.7 33.2" fill="#24237a" stroke="#07061f" stroke-width="1.8" stroke-linejoin="round"/>
+        <circle cx="101.4" cy="33.8" r="3.2" fill="#c98a1c" stroke="#07061f" stroke-width="1.6"/>
+        <circle cx="86.0" cy="-46.0" r="5" fill="#c98a1c" stroke="#07061f" stroke-width="2"/>
+        <circle cx="84.6" cy="-47.4" r="1.5" fill="#ffe2a0"/>
+      </g>
+      <!-- ponta de trás do cachecol -->
+      <path fill="url(#tbsilk)" fill-opacity=".75" stroke="#5a6fc4" stroke-width="1.3" stroke-linejoin="round" d="M-28 20 C-46 26 -70 18 -86 4 C-94 -2 -104 -2 -114 -8 L-108 2 L-120 4 C-104 14 -90 22 -74 26 C-58 30 -42 30 -26 28 Z">
+        <animate attributeName="d" dur="1.9s" repeatCount="indefinite" begin="-.5s" values="M-28 20 C-46 26 -70 18 -86 4 C-94 -2 -104 -2 -114 -8 L-108 2 L-120 4 C-104 14 -90 22 -74 26 C-58 30 -42 30 -26 28 Z;M-28 20 C-48 22 -70 10 -88 8 C-98 8 -108 12 -118 10 L-110 18 L-120 24 C-104 28 -90 30 -74 32 C-58 34 -42 32 -26 28 Z;M-28 20 C-46 26 -70 18 -86 4 C-94 -2 -104 -2 -114 -8 L-108 2 L-120 4 C-104 14 -90 22 -74 26 C-58 30 -42 30 -26 28 Z"/>
+      </path>
+      <polygon points="-21.9 -101.7 -11.9 -96.2 -14.7 -83.8 -22.9 -89.2" fill="url(#tbmoon)" stroke="#4a4f9e" stroke-width="1.4" stroke-linejoin="round"/><path d="M-21.9 -101.7 L-18.0 -92.0 L-14.7 -83.8" stroke="#ffffff" stroke-width=".9" opacity=".7" fill="none"/><polygon points="21.9 -101.7 25.3 -90.8 14.7 -83.8 12.5 -93.3" fill="url(#tbmoon)" stroke="#4a4f9e" stroke-width="1.4" stroke-linejoin="round"/><path d="M21.9 -101.7 L18.0 -92.0 L14.7 -83.8" stroke="#ffffff" stroke-width=".9" opacity=".7" fill="none"/><polygon points="0.0 -109.7 8.1 -99.8 0.0 -88.1 -6.3 -97.1" fill="url(#tbmoon)" stroke="#4a4f9e" stroke-width="1.4" stroke-linejoin="round"/><path d="M0.0 -109.7 L0.0 -98.0 L0.0 -88.1" stroke="#ffffff" stroke-width=".9" opacity=".7" fill="none"/>
+      <!-- abdômen com a runa espiral -->
+      <circle cx="0" cy="-40" r="52" fill="url(#tbabd)" stroke="#07061f" stroke-width="2.6"/>
+      <path d="M-40 -66 Q-26 -86 0 -91" stroke="#6f78ff" stroke-width="2.6" fill="none" stroke-linecap="round" opacity=".8"/>
+      <circle class="byte-rune" cx="0" cy="-52" r="26" fill="url(#tbruneglow)"/>
+      <path class="byte-rune" d="M0.0 -53.5 L0.4 -53.7 L0.9 -53.8 L1.5 -53.7 L2.1 -53.4 L2.6 -53.0 L3.0 -52.4 L3.3 -51.6 L3.3 -50.8 L3.2 -49.9 L2.7 -49.0 L2.1 -48.2 L1.1 -47.5 L0.1 -47.1 L-1.2 -47.0 L-2.4 -47.2 L-3.7 -47.7 L-4.8 -48.6 L-5.7 -49.7 L-6.3 -51.1 L-6.6 -52.7 L-6.5 -54.3 L-6.0 -56.0 L-5.0 -57.5 L-3.7 -58.7 L-2.1 -59.7 L-0.2 -60.2 L1.8 -60.3 L3.9 -59.8 L5.8 -58.9 L7.5 -57.4 L8.8 -55.6 L9.7 -53.4 L10.0 -51.1 L9.7 -48.6 L8.8 -46.3 L7.4 -44.1 L5.4 -42.4 L3.0 -41.1 L0.4 -40.4 L-2.5 -40.4 L-5.3 -41.1 L-7.9 -42.5 L-10.1 -44.5 L-11.9 -47.0 L-13.0 -49.9 L-13.3 -53.1 L-12.9 -56.4 L-11.7 -59.4 L-9.8 -62.2 L-7.2 -64.5 L-4.1 -66.1 L-0.6 -66.9 L3.0 -66.9 L6.6 -66.0 L9.9 -64.2 L12.7 -61.7 L14.9 -58.4 L16.3 -54.7 L16.7 -50.8 L16.2 -46.7" stroke="#5fb8ff" stroke-width="3.4" fill="none" stroke-linecap="round" filter="url(#tbglow)"/>
+      <polygon points="-51.5 -67.0 -38.9 -64.6 -37.7 -50.4 -48.3 -53.3" fill="url(#tbmoon)" stroke="#4a4f9e" stroke-width="1.4" stroke-linejoin="round"/><path d="M-51.5 -67.0 L-44.0 -58.0 L-37.7 -50.4" stroke="#ffffff" stroke-width=".9" opacity=".7" fill="none"/>
+      <polygon points="51.5 -67.0 51.4 -54.2 37.7 -50.4 38.6 -61.3" fill="url(#tbmoon)" stroke="#4a4f9e" stroke-width="1.4" stroke-linejoin="round"/><path d="M51.5 -67.0 L44.0 -58.0 L37.7 -50.4" stroke="#ffffff" stroke-width=".9" opacity=".7" fill="none"/>
+      <polygon points="-58.9 -28.2 -52.6 -35.9 -42.4 -31.5 -48.4 -25.3" fill="url(#tbmoon)" stroke="#4a4f9e" stroke-width="1.4" stroke-linejoin="round"/><path d="M-58.9 -28.2 L-50.0 -30.0 L-42.4 -31.5" stroke="#ffffff" stroke-width=".9" opacity=".7" fill="none"/>
+      <polygon points="58.9 -28.2 50.1 -23.5 42.4 -31.5 50.3 -34.9" fill="url(#tbmoon)" stroke="#4a4f9e" stroke-width="1.4" stroke-linejoin="round"/><path d="M58.9 -28.2 L50.0 -30.0 L42.4 -31.5" stroke="#ffffff" stroke-width=".9" opacity=".7" fill="none"/>
+      
+      <g>
+        <path d="M-24.0 8.0 L-62.0 -42.0 L-71.9 28.7" stroke="#07061f" stroke-width="12" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M-24.0 8.0 L-62.0 -42.0" stroke="url(#tbleg)" stroke-width="8.5" fill="none" stroke-linecap="round"/>
+        <path d="M-62.0 -42.0 L-71.9 28.7" stroke="url(#tbleg)" stroke-width="6.5" fill="none" stroke-linecap="round"/>
+        <path d="M-22.1 6.5 L-60.1 -43.5" stroke="#5a60d6" stroke-width="1.8" stroke-linecap="round" opacity=".9"/><polygon points="-49.0 -24.9 -41.8 -23.2 -41.4 -14.9 -47.5 -16.9" fill="url(#tbmoon)" stroke="#4a4f9e" stroke-width="1.4" stroke-linejoin="round"/><path d="M-49.0 -24.9 L-44.9 -19.5 L-41.4 -14.9" stroke="#ffffff" stroke-width=".9" opacity=".7" fill="none"/>
+        <g class="byte-blade" filter="url(#tbglow)">
+          <polygon points="-71.9 28.7 -80.5 42.9 -78.8 77.9 -74.0 43.8" fill="url(#tbcrysL)"/>
+          <polygon points="-71.9 28.7 -67.6 44.7 -78.8 77.9 -74.0 43.8" fill="url(#tbcrysR)"/>
+          <polygon points="-71.9 28.7 -80.5 42.9 -78.8 77.9 -67.6 44.7" fill="none" stroke="#1d4fa0" stroke-width="1.5" stroke-linejoin="round"/>
+        </g>
+        <circle cx="-71.9" cy="28.7" r="3.2" fill="#c98a1c" stroke="#07061f" stroke-width="1.6"/>
+        <circle cx="-62.0" cy="-42.0" r="5" fill="#c98a1c" stroke="#07061f" stroke-width="2"/>
+        <circle cx="-63.4" cy="-43.4" r="1.5" fill="#ffe2a0"/>
+      </g>
+      <g>
+        <path d="M24.0 8.0 L62.0 -42.0 L71.9 28.7" stroke="#07061f" stroke-width="12" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M24.0 8.0 L62.0 -42.0" stroke="url(#tbleg)" stroke-width="8.5" fill="none" stroke-linecap="round"/>
+        <path d="M62.0 -42.0 L71.9 28.7" stroke="url(#tbleg)" stroke-width="6.5" fill="none" stroke-linecap="round"/>
+        <path d="M22.1 6.5 L60.1 -43.5" stroke="#5a60d6" stroke-width="1.8" stroke-linecap="round" opacity=".9"/><polygon points="49.0 -24.9 49.3 -17.5 41.4 -14.9 41.7 -21.3" fill="url(#tbmoon)" stroke="#4a4f9e" stroke-width="1.4" stroke-linejoin="round"/><path d="M49.0 -24.9 L44.9 -19.5 L41.4 -14.9" stroke="#ffffff" stroke-width=".9" opacity=".7" fill="none"/>
+        <g class="byte-blade" filter="url(#tbglow)">
+          <polygon points="71.9 28.7 67.6 44.7 78.8 77.9 74.0 43.8" fill="url(#tbcrysL)"/>
+          <polygon points="71.9 28.7 80.5 42.9 78.8 77.9 74.0 43.8" fill="url(#tbcrysR)"/>
+          <polygon points="71.9 28.7 67.6 44.7 78.8 77.9 80.5 42.9" fill="none" stroke="#1d4fa0" stroke-width="1.5" stroke-linejoin="round"/>
+        </g>
+        <circle cx="71.9" cy="28.7" r="3.2" fill="#c98a1c" stroke="#07061f" stroke-width="1.6"/>
+        <circle cx="62.0" cy="-42.0" r="5" fill="#c98a1c" stroke="#07061f" stroke-width="2"/>
+        <circle cx="60.6" cy="-43.4" r="1.5" fill="#ffe2a0"/>
+      </g>
+      <g>
+        <path d="M-20.0 20.0 L-58.0 2.0 L-49.3 42.9" stroke="#07061f" stroke-width="12" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M-20.0 20.0 L-58.0 2.0" stroke="url(#tbleg)" stroke-width="8.5" fill="none" stroke-linecap="round"/>
+        <path d="M-58.0 2.0 L-49.3 42.9" stroke="url(#tbleg)" stroke-width="6.5" fill="none" stroke-linecap="round"/>
+        <path d="M-19.0 17.8 L-57.0 -0.2" stroke="#5a60d6" stroke-width="1.8" stroke-linecap="round" opacity=".9"/><polygon points="-47.0 7.2 -39.8 5.4 -35.7 12.5 -42.0 13.6" fill="url(#tbmoon)" stroke="#4a4f9e" stroke-width="1.4" stroke-linejoin="round"/><path d="M-47.0 7.2 L-40.9 10.1 L-35.7 12.5" stroke="#ffffff" stroke-width=".9" opacity=".7" fill="none"/>
+        <g class="byte-blade" filter="url(#tbglow)">
+          <polygon points="-49.3 42.9 -53.8 53.0 -42.8 73.9 -47.5 51.7" fill="url(#tbcrysL)"/>
+          <polygon points="-49.3 42.9 -41.1 50.3 -42.8 73.9 -47.5 51.7" fill="url(#tbcrysR)"/>
+          <polygon points="-49.3 42.9 -53.8 53.0 -42.8 73.9 -41.1 50.3" fill="none" stroke="#1d4fa0" stroke-width="1.5" stroke-linejoin="round"/>
+        </g>
+        <circle cx="-49.3" cy="42.9" r="3.2" fill="#c98a1c" stroke="#07061f" stroke-width="1.6"/>
+        <circle cx="-58.0" cy="2.0" r="5" fill="#c98a1c" stroke="#07061f" stroke-width="2"/>
+        <circle cx="-59.4" cy="0.6" r="1.5" fill="#ffe2a0"/>
+      </g>
+      <g>
+        <path d="M20.0 20.0 L58.0 2.0 L49.3 42.9" stroke="#07061f" stroke-width="12" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M20.0 20.0 L58.0 2.0" stroke="url(#tbleg)" stroke-width="8.5" fill="none" stroke-linecap="round"/>
+        <path d="M58.0 2.0 L49.3 42.9" stroke="url(#tbleg)" stroke-width="6.5" fill="none" stroke-linecap="round"/>
+        <path d="M19.0 17.8 L57.0 -0.2" stroke="#5a60d6" stroke-width="1.8" stroke-linecap="round" opacity=".9"/><polygon points="47.0 7.2 43.8 13.9 35.7 12.5 38.9 7.0" fill="url(#tbmoon)" stroke="#4a4f9e" stroke-width="1.4" stroke-linejoin="round"/><path d="M47.0 7.2 L40.9 10.1 L35.7 12.5" stroke="#ffffff" stroke-width=".9" opacity=".7" fill="none"/>
+        <g class="byte-blade" filter="url(#tbglow)">
+          <polygon points="49.3 42.9 41.1 50.3 42.8 73.9 47.5 51.7" fill="url(#tbcrysL)"/>
+          <polygon points="49.3 42.9 53.8 53.0 42.8 73.9 47.5 51.7" fill="url(#tbcrysR)"/>
+          <polygon points="49.3 42.9 41.1 50.3 42.8 73.9 53.8 53.0" fill="none" stroke="#1d4fa0" stroke-width="1.5" stroke-linejoin="round"/>
+        </g>
+        <circle cx="49.3" cy="42.9" r="3.2" fill="#c98a1c" stroke="#07061f" stroke-width="1.6"/>
+        <circle cx="58.0" cy="2.0" r="5" fill="#c98a1c" stroke="#07061f" stroke-width="2"/>
+        <circle cx="56.6" cy="0.6" r="1.5" fill="#ffe2a0"/>
+      </g>
+      <!-- cabeça -->
+      <ellipse cx="0" cy="10" rx="38" ry="31" fill="url(#tbhead)" stroke="#07061f" stroke-width="2.6"/>
+      <path d="M-24 -10 Q-14 -20 4 -21" stroke="#6f78ff" stroke-width="2.2" fill="none" stroke-linecap="round" opacity=".8"/>
+      <polygon points="-40.7 -7.8 -31.3 -4.4 -32.0 6.6 -39.8 3.1" fill="url(#tbmoon)" stroke="#4a4f9e" stroke-width="1.4" stroke-linejoin="round"/><path d="M-40.7 -7.8 L-36.0 0.0 L-32.0 6.6" stroke="#ffffff" stroke-width=".9" opacity=".7" fill="none"/>
+      <polygon points="40.7 -7.8 42.1 2.0 32.0 6.6 31.4 -1.9" fill="url(#tbmoon)" stroke="#4a4f9e" stroke-width="1.4" stroke-linejoin="round"/><path d="M40.7 -7.8 L36.0 0.0 L32.0 6.6" stroke="#ffffff" stroke-width=".9" opacity=".7" fill="none"/>
+      <g class="byte-blade" filter="url(#tbglow)"><polygon points="-15.6 -18.4 -34.0 -42.0 -26.3 -27.7" fill="url(#tbcrysL)"/><polygon points="-24.4 -13.6 -34.0 -42.0 -26.3 -27.7" fill="url(#tbcrysR)"/><polygon points="-15.6 -18.4 -34.0 -42.0 -24.4 -13.6" fill="none" stroke="#1d4fa0" stroke-width="1.4" stroke-linejoin="round"/></g><g class="byte-blade" filter="url(#tbglow)"><polygon points="24.4 -13.6 34.0 -42.0 26.3 -27.7" fill="url(#tbcrysL)"/><polygon points="15.6 -18.4 34.0 -42.0 26.3 -27.7" fill="url(#tbcrysR)"/><polygon points="24.4 -13.6 34.0 -42.0 15.6 -18.4" fill="none" stroke="#1d4fa0" stroke-width="1.4" stroke-linejoin="round"/></g>
+      <!-- 6 olhos pequenos luminosos -->
+      <g filter="url(#tbglow)">
+        <circle class="byte-mini" cx="-5" cy="-12" r="2.7" fill="#7cd0ff"/>
+        <circle class="byte-mini" cx="5" cy="-12" r="2.7" fill="#7cd0ff"/>
+        <circle class="byte-mini m2" cx="-14" cy="-8" r="2.4" fill="#7cd0ff"/>
+        <circle class="byte-mini m2" cx="14" cy="-8" r="2.4" fill="#7cd0ff"/>
+        <circle class="byte-mini m3" cx="-23" cy="-3" r="2" fill="#7cd0ff"/>
+        <circle class="byte-mini m3" cx="23" cy="-3" r="2" fill="#7cd0ff"/>
+      </g>
+      <!-- 2 olhos grandes âmbar -->
+      <g class="byte-eyes">
+        <circle cx="-14" cy="11" r="11.5" fill="url(#tbeye)" stroke="#07061f" stroke-width="2.2"/>
+        <circle cx="14" cy="11" r="11.5" fill="url(#tbeye)" stroke="#07061f" stroke-width="2.2"/>
+        <ellipse cx="-12" cy="12.5" rx="5" ry="6.4" fill="#120800"/>
+        <ellipse cx="12" cy="12.5" rx="5" ry="6.4" fill="#120800"/>
+        <circle cx="-17" cy="8.5" r="2.6" fill="#fff"/>
+        <circle cx="9" cy="8.5" r="2.6" fill="#fff"/>
+        <circle cx="-9" cy="16" r="1.1" fill="#fff" opacity=".8"/>
+        <circle cx="15" cy="16" r="1.1" fill="#fff" opacity=".8"/>
+      </g>
+      <!-- pálpebras (expressão determinada) -->
+      <path d="M-28 2 Q-15 -1 -1 6 L-1 -2 L-28 -2 Z" fill="#23227a"/><path d="M-27 2 Q-15 -1 -1 6" stroke="#07061f" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+      <path d="M28 2 Q15 -1 1 6 L1 -2 L28 -2 Z" fill="#23227a"/><path d="M27 2 Q15 -1 1 6" stroke="#07061f" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+      <!-- presas -->
+      <path d="M-9 34 Q-11 45 -5 50 Q-6 42 -3 35 Z" fill="#eef0ff" stroke="#07061f" stroke-width="1.6"/>
+      <path d="M9 34 Q11 45 5 50 Q6 42 3 35 Z" fill="#eef0ff" stroke="#07061f" stroke-width="1.6"/>
+      <!-- cachecol de seda (rasgado) -->
+      <path fill="url(#tbsilk)" fill-opacity=".9" stroke="#5a6fc4" stroke-width="1.4" stroke-linejoin="round" d="M-30 14 C-52 4 -58 -26 -74 -44 C-82 -54 -96 -58 -108 -70 L-100 -56 L-112 -60 C-96 -40 -80 -34 -70 -18 C-60 -2 -46 14 -28 24 Z">
+        <animate attributeName="d" dur="1.6s" repeatCount="indefinite" values="M-30 14 C-52 4 -58 -26 -74 -44 C-82 -54 -96 -58 -108 -70 L-100 -56 L-112 -60 C-96 -40 -80 -34 -70 -18 C-60 -2 -46 14 -28 24 Z;M-30 14 C-56 8 -66 -18 -78 -36 C-88 -50 -104 -48 -118 -56 L-106 -46 L-118 -44 C-100 -30 -84 -30 -72 -14 C-62 0 -46 14 -28 24 Z;M-30 14 C-52 4 -58 -26 -74 -44 C-82 -54 -96 -58 -108 -70 L-100 -56 L-112 -60 C-96 -40 -80 -34 -70 -18 C-60 -2 -46 14 -28 24 Z"/>
+      </path>
+      <path d="M-37 18 Q0 36 37 18 L38 27 L33 32 L29 29 Q0 43 -14 39 L-18 44 L-23 38 Q-33 35 -38 28 Z" fill="url(#tbsilk)" stroke="#5a6fc4" stroke-width="1.6" stroke-linejoin="round"/>
+      <path d="M-34 22 Q0 39 34 22" stroke="#eef3ff" stroke-width="1.2" fill="none" opacity=".8"/>
+      <path d="M-26 30 Q-4 40 20 33" stroke="#6f86d8" stroke-width="1" fill="none" opacity=".8"/>
+    </g></g>
+      </g>
+    </g>
+  </g>
+
+  <!-- painel -->
+  <text x="540" y="70" class="h">A Teia da Byte</text>
+  <text x="540" y="92" class="s">O seu último ano de contribuições, tecido em seda.</text>
+  <g transform="translate(540,124)"><text class="big">22</text><text x="42" y="-1" class="s">contribuições no último ano</text></g><g transform="translate(540,160)"><text class="big">6</text><text x="29" y="-1" class="s">dias tecidos na teia</text></g><g transform="translate(540,196)"><text class="big">Nov</text><text x="55" y="-1" class="s">mês mais ativo</text></g><g transform="translate(540,232)"><text class="big">05/11</text><text x="81" y="-1" class="s">maior gota (9 contribuições)</text></g>
+  <g transform="translate(540,284)">
+    <text class="s" y="4">menos</text>
+    <circle cx="70" cy="0" r="3.3" fill="url(#drop1)"/><circle cx="88" cy="0" r="4.0" fill="url(#drop2)"/><circle cx="106" cy="0" r="4.7" fill="url(#drop3)"/><circle cx="124" cy="0" r="5.4" fill="url(#drop4)"/>
+    <text class="s" x="138" y="4">mais</text>
+  </g>
+  </g>
+  <rect x=".5" y=".5" width="879" height="323" rx="6" fill="none" stroke="#1e3a6e"/>
+</svg>
